@@ -1,21 +1,105 @@
-# 💫 About Me:
-About Me<br>Hi there! 👋 I’m Harshita Kumari, a passionate and curious tech enthusiast on a continuous journey of learning and innovation. I thrive on transforming ideas into impactful, real-world solutions using the power of technology.<br><br>With a strong foundation in Python, C, Java, and Web Development, I enjoy exploring all aspects of programming and software development. Currently, I’m deepening my knowledge in Data Structures and Algorithms (DSA) and enhancing my skills in Java and SQL—all with the goal of building scalable, optimized, and user-friendly applications.
+# Hi, I'm Harshita Kumari 👋
 
+### Software Developer | Java & Backend Development | Full Stack | iOS Development
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Harshitakumari08&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Harshitakumari08&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Harshitakumari08&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I'm a Computer Science Engineering student specializing in Artificial Intelligence & Machine Learning at Galgotias University (2023–2027).
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Harshitakumari08&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+I enjoy building practical software applications, developing backend services, working with databases, and solving programming problems. My experience includes Java, Spring Boot, REST APIs, full-stack development, and native iOS application development using Swift and SwiftUI.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I completed an **iOS Application Development Internship at Infosys, Mysore**, where I worked on a Fleet Management System using SwiftUI and MVVM architecture.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Harshitakumari08&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- 🎓 B.Tech CSE (AI & ML), Galgotias University
+- 💻 Interested in Java Development, Backend Engineering, Software Development & Full Stack Development
+- 🍎 Experience in iOS Application Development with SwiftUI
+- 🧩 Solved 600+ coding problems
+- 🚀 Continuously learning and building software projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+## 💻 Technical Skills
+
+**Languages**
+
+Java · Python · JavaScript · TypeScript · Swift · SQL
+
+**Backend Development**
+
+Spring Boot · FastAPI · REST APIs
+
+**Frontend Development**
+
+React · HTML · CSS · SwiftUI
+
+**Databases**
+
+PostgreSQL · MySQL · Redis · Supabase
+
+**Core Computer Science**
+
+Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks
+
+**Tools & Platforms**
+
+Git · GitHub · Docker · Jira · VS Code · Xcode
+
+---
+
+## 💼 Experience
+
+**iOS Application Developer Intern — Infosys**
+
+*May 2026 – June 2026 | Mysore, India*
+
+- Developed Fleet Management System interfaces using Swift and SwiftUI.
+- Worked with MVVM architecture and Supabase-backed application workflows.
+- Used Git, GitHub, and Jira for development collaboration and task tracking.
+
+---
+
+## 🚀 Featured Projects
+
+**1. Smart Commerce Platform with AI Recommendation Engine**
+
+`Java` `Spring Boot` `React` `PostgreSQL` `Redis`
+
+- Full-stack e-commerce application with product listings, cart management, checkout, and order processing.
+- Backend REST APIs using Java and Spring Boot.
+- Product recommendation logic, JWT authentication, role-based access control, and inventory locking.
+
+**2. Newtonite – Operations Under Pressure**
+
+`Python` `FastAPI` `React` `TypeScript` `PostgreSQL`
+
+- Full-stack operational work-management platform.
+- Implemented JWT authentication, resource-level RBAC, and workflow management.
+- Used optimistic locking, atomic transactions, idempotency keys, and transactional outbox-based notifications.
+
+**3. Fleet Management System**
+
+`Swift` `SwiftUI` `MVVM` `Supabase`
+
+- iOS application developed during the Infosys internship.
+- Worked on vehicle, trip tracking, and maintenance workflows with role-based user experiences.
+
+**4. Clarity – Speech Confidence App**
+
+`SwiftUI` `Speech Framework` `AVFoundation` `MVVM`
+
+- Native iOS speech-coaching application.
+- Implemented speech-to-text transcription, pronunciation practice, confidence scoring, and personalized feedback.
+
+---
+
+## 📊 GitHub Statistics
+
+![](https://github-readme-stats.vercel.app/api?username=Harshitakumari08&theme=dark&hide_border=true&show_icons=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Harshitakumari08&theme=dark&hide_border=true&layout=compact)
+
+---
+
+## 🤝 Connect With Me
+
+- LinkedIn: [Harshita Kumari](https://www.linkedin.com/)
+- GitHub: [Harshitakumari08](https://github.com/Harshitakumari08)
+- Codolio: [My Coding Profile](https://codolio.com/)
