@@ -73,10 +73,10 @@ open_to: Software Development Opportunities
 
 **May 2026 – June 2026 | Mysore, India**
 
-- Developed user interface components for a Fleet Management System using **Swift and SwiftUI**.
-- Translated Figma designs into functional iOS application screens.
-- Worked with **MVVM architecture** and Supabase-backed application workflows.
-- Used Git, GitHub and Jira during the development process.
+- Focused on the iOS application's **user interface**, building screens with **Swift and SwiftUI**.
+- Translated **Figma designs into functional SwiftUI screens** and refined the user experience.
+- Worked within the **MVVM architecture** and integrated the UI with Supabase-backed application workflows.
+- Collaborated using Git, GitHub and Jira during the development process.
 
 ---
 
@@ -142,7 +142,7 @@ A full-stack operational platform designed for managing, assigning and resolving
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Harshitakumari08/Newtonite_/main/frontend/public/ops-queue-flow.jpg" width="100%" alt="Newtonite workflow architecture" />
+<img src="https://raw.githubusercontent.com/Harshitakumari08/Newtonite_/main/frontend/public/ops-queue-flow.jpg" width="100%" height="170" style="object-fit:contain; background:#0D1117; border-radius:8px;" alt="Newtonite workflow architecture" />
 
 <a href="https://github.com/Harshitakumari08/Newtonite_">
 <strong>↗ Explore Newtonite</strong>
@@ -175,7 +175,7 @@ An iOS fleet management application developed during my Infosys internship.
 - Worked with MVVM architecture.
 - Fleet Manager, Driver and Maintenance experiences.
 
-<img src="https://raw.githubusercontent.com/Harshitakumari08/Fleet/main/Fleet/Assets.xcassets/AppIcon.imageset/resized-image-4.jpeg" width="75" alt="Fleet app icon" />
+<img src="https://raw.githubusercontent.com/Harshitakumari08/Fleet/main/Fleet/Assets.xcassets/AppIcon.imageset/resized-image-4.jpeg" width="88" height="88" style="object-fit:contain; border-radius:14px;" alt="Fleet app icon" />
 
 <a href="https://github.com/Harshitakumari08/Fleet">↗ View Repository</a>
 
@@ -198,7 +198,7 @@ A native iOS application focused on speech practice and confidence-building.
 - AVFoundation for audio-related functionality.
 - SwiftData for application data management.
 
-<img src="https://raw.githubusercontent.com/Harshitakumari08/Clarity/main/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png" width="75" alt="Clarity app icon" />
+<img src="https://raw.githubusercontent.com/Harshitakumari08/Clarity/main/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png" width="88" height="88" style="object-fit:contain; border-radius:14px;" alt="Clarity app icon" />
 
 <a href="https://github.com/Harshitakumari08/Clarity">↗ View Repository</a>
 
