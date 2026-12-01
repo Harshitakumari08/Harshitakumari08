@@ -25,7 +25,7 @@ I've also gained industry experience as an **iOS Application Development Intern 
 ```yaml
 name: Harshita Kumari
 education: B.Tech CSE (AI & ML) — 2027
-role: Aspiring Software Developer
+role: Software Developer
 
 focus:
   - Java & Data Structures and Algorithms
@@ -80,9 +80,12 @@ open_to: Software Development Opportunities
 
 ---
 
+
 ## 🚀 Featured Projects
 
 <div align="center">
+
+### ⭐ Full-Stack & Backend Projects
 
 <table>
 <tr>
@@ -90,80 +93,114 @@ open_to: Software Development Opportunities
 
 <h3>01. Smart Commerce</h3>
 
-**Full-Stack E-Commerce Platform**
+<strong>Full-Stack E-Commerce Platform</strong>
 
-`Java` `Spring Boot` `React` `TypeScript` `PostgreSQL` `Redis`
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
 
-A commerce application focused on backend foundations and full-stack development.
+A full-stack commerce application exploring backend engineering, REST API design, authentication, and product catalog management.
 
-- REST APIs for authentication and product management.
-- JWT-based authentication and role-aware access control.
-- Product search, filtering, sorting and pagination.
-- Recommendation and additional commerce modules are in progress.
+**Implemented**
+- User registration, login and JWT access/refresh authentication.
+- BCrypt password hashing and role-aware authorization.
+- Product catalog APIs with search, filtering, sorting and pagination.
+- Product and category management.
+- PostgreSQL persistence and Redis caching configuration.
 
-<a href="https://github.com/Harshitakumari08/smart-commerce-platform-ai">View Repository →</a>
+**Currently developing:** Personalized recommendations, analytics and additional commerce workflows.
+
+<br/>
+
+<a href="https://github.com/Harshitakumari08/smart-commerce-platform-ai">
+<strong>↗ Explore Smart Commerce</strong>
+</a>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>02. Newtonite</h3>
 
-**Operations & Work Management Platform**
+<strong>Operations & Work Management Platform</strong>
 
-`Python` `FastAPI` `React` `TypeScript` `PostgreSQL`
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
 
-A full-stack application focused on reliable operational workflows.
+A full-stack operational platform designed for managing, assigning and resolving work items with reliable workflows and auditability.
 
-- JWT authentication and resource-level RBAC.
-- Optimistic locking and idempotency.
-- Transactional workflows, audit trails and notifications.
-
-<a href="https://github.com/Harshitakumari08/Newtonite_">View Repository →</a>
+**Engineering highlights**
+- JWT authentication and resource-level role-based access control.
+- Optimistic locking for concurrent updates.
+- Idempotency for safer request processing.
+- Transactional workflows with PostgreSQL.
+- Transactional outbox pattern for background notifications.
+- Append-only activity events and audit trails.
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Harshitakumari08/Newtonite_/main/frontend/public/ops-queue-flow.jpg" width="100%" alt="Newtonite operations queue workflow" />
+<img src="https://raw.githubusercontent.com/Harshitakumari08/Newtonite_/main/frontend/public/ops-queue-flow.jpg" width="100%" alt="Newtonite workflow architecture" />
+
+<a href="https://github.com/Harshitakumari08/Newtonite_">
+<strong>↗ Explore Newtonite</strong>
+</a>
 
 </td>
 </tr>
+</table>
 
+---
+
+### 🍎 iOS & Application Development Projects
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
 <h3>03. Fleet</h3>
 
-**Fleet Management iOS Application**
+<strong>Fleet Management iOS Application</strong>
 
-`Swift` `SwiftUI` `MVVM` `Supabase`
+<img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
+<img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
 
 An iOS fleet management application developed during my Infosys internship.
 
-- Contributed to UI implementation using SwiftUI.
-- Translated Figma designs into application interfaces.
-- Worked on fleet manager, driver and maintenance-related experiences.
+- Implemented UI screens using SwiftUI.
+- Translated Figma designs into functional interfaces.
+- Worked with MVVM architecture.
+- Fleet Manager, Driver and Maintenance experiences.
 
-<img src="https://raw.githubusercontent.com/Harshitakumari08/Fleet/main/Fleet/Assets.xcassets/AppIcon.imageset/resized-image-4.jpeg" width="110" alt="Fleet app icon" />
+<img src="https://raw.githubusercontent.com/Harshitakumari08/Fleet/main/Fleet/Assets.xcassets/AppIcon.imageset/resized-image-4.jpeg" width="75" alt="Fleet app icon" />
 
-<a href="https://github.com/Harshitakumari08/Fleet">View Repository →</a>
+<a href="https://github.com/Harshitakumari08/Fleet">↗ View Repository</a>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>04. Clarity</h3>
 
-**Speech Confidence Application**
+<strong>Speech Confidence Application</strong>
 
-`SwiftUI` `Speech Framework` `AVFoundation` `SwiftData`
+<img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
+<img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white" />
+<img src="https://img.shields.io/badge/SwiftData-007AFF?style=flat-square&logo=apple&logoColor=white" />
 
-A native iOS project focused on speech practice and confidence-building.
+A native iOS application focused on speech practice and confidence-building.
 
-- Explores speech-related application workflows.
-- Uses Apple's Speech Framework and AVFoundation.
-- Uses SwiftData for application data management.
+- Speech-related application workflows.
+- Apple's Speech Framework for speech recognition.
+- AVFoundation for audio-related functionality.
+- SwiftData for application data management.
 
-<img src="https://raw.githubusercontent.com/Harshitakumari08/Clarity/main/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png" width="110" alt="Clarity app icon" />
+<img src="https://raw.githubusercontent.com/Harshitakumari08/Clarity/main/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png" width="75" alt="Clarity app icon" />
 
-<a href="https://github.com/Harshitakumari08/Clarity">View Repository →</a>
+<a href="https://github.com/Harshitakumari08/Clarity">↗ View Repository</a>
 
 </td>
 </tr>
@@ -171,7 +208,6 @@ A native iOS project focused on speech practice and confidence-building.
 
 </div>
 
----
 
 ## 📊 GitHub Statistics
 
